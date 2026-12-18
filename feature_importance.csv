@@ -1,0 +1,9 @@
+feature,importance
+temperature_c,0.5894232789587189
+motor_current_a,0.5500169684553207
+maintenance_days_ago,0.5180900562515849
+load_pct,0.5065061818657223
+vibration_mm_s,0.45682333156823196
+machine_age_years,0.35912267579380236
+operating_hours,0.2899963951417563
+pressure_bar,0.0041843724581781165
